@@ -1,0 +1,11 @@
+# Askpile has no Python dependencies.
+#
+# This project is a single static HTML/CSS/JavaScript file with no build
+# step and no backend. It runs entirely in the browser.
+#
+# This file is included only in case you want to serve it locally with
+# Python's built-in web server (optional, no installs required):
+#
+#   python3 -m http.server 8000
+#
+# No packages need to be installed for this project to run.
